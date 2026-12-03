@@ -6,10 +6,10 @@ public class Ejercicio8 {
 
 	public void hanoi(int discs, int from, int to, int temp) {
 		if (discs == 1) {
-			System.out.printf("%d → %d%n", from, to);
+			System.out.printf("%d , %d%n", from, to);
 		} else {
 			hanoi(discs - 1, from, temp, to);
-			System.out.printf("%d → %d%n", from, to);
+			System.out.printf("%d , %d%n", from, to);
 			hanoi(discs - 1, temp, to, from);
 		}
 	}
