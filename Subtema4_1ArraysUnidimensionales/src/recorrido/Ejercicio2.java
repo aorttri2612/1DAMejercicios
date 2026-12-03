@@ -12,7 +12,7 @@ public class Ejercicio2 {
 	 * muestra los elementos de las posiciones pares; si es false, los de las
 	 * posiciones impares.
 	 */
-	public static void mostrarPosiciones() {
+	public void mostrarPosiciones() {
 		int[] numeros = { 4, 6, 13, 12, 25, 23, 9, 17 };
 
 		ConsoleIO.write("¿Mostrar las posiciones pares? (s = pares, n = impares): ");
@@ -25,6 +25,6 @@ public class Ejercicio2 {
 	}
 
 	public static void main(String[] args) {
-		mostrarPosiciones();
+		new Ejercicio2().mostrarPosiciones();
 	}
 }
