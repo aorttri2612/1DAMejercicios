@@ -2,6 +2,8 @@ package recorrido;
 
 import java.util.Scanner;
 
+import arraysUnidimensionales.ConsoleIO;
+
 public class Ejercicio2 {
 	private static final ConsoleIO console = new ConsoleIO(new Scanner(System.in));
 

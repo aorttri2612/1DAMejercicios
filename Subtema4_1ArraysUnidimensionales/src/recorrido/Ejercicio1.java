@@ -1,5 +1,7 @@
 package recorrido;
 
+import arraysUnidimensionales.ConsoleIO;
+
 public class Ejercicio1 {
 
 	/**

@@ -3,6 +3,8 @@ package recorrido;
 import java.util.Arrays;
 import java.util.Scanner;
 
+import arraysUnidimensionales.ConsoleIO;
+
 public class Ejercicio3 {
 	private static final int TAMANO = 6;
 

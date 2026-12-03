@@ -1,4 +1,4 @@
-package recorrido;
+package arraysUnidimensionales;
 
 import java.util.Arrays;
 import java.util.InputMismatchException;
