@@ -165,7 +165,7 @@ public class ConsoleIO {
 		System.out.println(color + String.format(format, args) + RESET_TEXT);
 	}
 
-	public void writeln() {
+	public static void writeln() {
 		System.out.println();
 	}
 
