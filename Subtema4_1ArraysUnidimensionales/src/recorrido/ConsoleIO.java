@@ -1,4 +1,4 @@
-package ejercicios;
+package recorrido;
 
 import java.util.Arrays;
 import java.util.InputMismatchException;
@@ -153,7 +153,7 @@ public class ConsoleIO {
 		System.out.println(color + value + RESET_TEXT);
 	}
 
-	public void writelnf(String format, Object... args) {
+	public static void writelnf(String format, Object... args) {
 		System.out.printf(format + "%n", args);
 	}
 

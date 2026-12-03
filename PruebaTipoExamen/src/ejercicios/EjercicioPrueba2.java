@@ -2,6 +2,8 @@ package ejercicios;
 
 import java.util.Arrays;
 
+import recorrido.ConsoleIO;
+
 public class EjercicioPrueba2 {
 
 	int array[] = new int[] { 1, 5, 4, 5, 1 };

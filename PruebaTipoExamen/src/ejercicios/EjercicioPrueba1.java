@@ -2,6 +2,8 @@ package ejercicios;
 
 import java.util.Arrays;
 
+import recorrido.ConsoleIO;
+
 public class EjercicioPrueba1 {
 
 	public void show(int arrayent[]) {
