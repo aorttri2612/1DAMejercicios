@@ -19,7 +19,7 @@ public class Exercise2 {
 		if (text.length() == 1) {
 			return false; // caso base: 1 carácter es impar
 		}
-		return isEvenRecursive(text.substring(2)); // quita 2 caracteres y repite
+		return isEvenRecursive(text.substring(2));
 	}
 
 	public void show() {

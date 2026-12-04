@@ -2,20 +2,11 @@ import java.util.Random;
 
 import USERrEQUESTS.Colors;
 
-/**
- * Cubo de Rubik 3x3 en Java SIN arrays ni listas: solo bucles for y condiciones if.
- *
- * El estado del cubo es un StringBuilder de 54 caracteres ('0'..'5' = color).
- * Posición de una pegatina = cara*9 + fila*3 + columna.
- * Caras: 0=U (arriba), 1=L (izq), 2=F (frente), 3=R (der), 4=B (atrás), 5=D (abajo)
- * Desarrollo plano:      U
- *                      L F R B
- *                        D
- */
+
 public class CuboRubik {
 
     static final String NOMBRES = "ULFRBD";
-    static final String COLORES = "BNVRAY"; // Blanco, Naranja, Verde, Rojo, Azul, Amarillo
+    static final String COLORES = "BNVRAY"; // Blanco, morado, Verde, Rojo, Azul, Amarillo
 
     StringBuilder cubo = new StringBuilder();
 
@@ -27,7 +18,6 @@ public class CuboRubik {
         return cara * 9 + fila * 3 + col;
     }
 
-    /** Deja el cubo resuelto: cada cara de un solo color. */
     void reiniciar() {
         cubo.setLength(0);
         for (int c = 0; c < 6; c++) {
@@ -37,18 +27,15 @@ public class CuboRubik {
         }
     }
 
-    /**
-     * Posición (0..53) de la pegatina i (0..2) de la tira t (0..3) que rodea a la cara.
-     * Al girar la cara en sentido horario, la tira t pasa a la tira t+1.
-     */
+   
     static int pos(int cara, int t, int i) {
-        if (cara == 0) { // U
+        if (cara == 0) { 
             if (t == 0) return idx(2, 0, i);
             if (t == 1) return idx(1, 0, i);
             if (t == 2) return idx(4, 0, i);
             return idx(3, 0, i);
         }
-        if (cara == 1) { // L
+        if (cara == 1) {
             if (t == 0) return idx(2, i, 0);
             if (t == 1) return idx(5, i, 0);
             if (t == 2) return idx(4, 2 - i, 2);
