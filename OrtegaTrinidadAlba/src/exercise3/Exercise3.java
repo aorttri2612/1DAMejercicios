@@ -13,7 +13,6 @@ public class Exercise3 {
 
 	private ConsoleIO io = new ConsoleIO(new Scanner(System.in));
 
-	// Crea un array del tamaño indicado y lo rellena con lo que escribe el usuario
 	public char[] createArray(int size) {
 		char[] charArray = new char[size];
 		for (int i = 0; i < size; i++) {
@@ -45,6 +44,7 @@ public class Exercise3 {
 	public void show() {
 		int size = io.readIntGreaterOrEqualThan("Tamaño del array (mínimo 9): ", 9);
 		char[] charArray = createArray(size);
+		char[] subArray;
 
 		String searchString = "";
 		boolean correct = false;
@@ -59,7 +59,7 @@ public class Exercise3 {
 				io.writelnError(e.getMessage() + ". Inténtalo de nuevo.");
 			}
 		}
-		char[] subArray = createSubArray(charArray, searchString);
+		subArray = createSubArray(charArray, searchString);
 
 		if (subArray.length == 0) {
 			io.writeln("La cadena no se ha encontrado en el array");

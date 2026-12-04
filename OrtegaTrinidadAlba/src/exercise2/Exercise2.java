@@ -23,11 +23,12 @@ public class Exercise2 {
 	}
 
 	public void show() {
-		String text = io.readString("Introduce una cadena: ");
+		String text;
+		text = io.readString("Introduce una cadena: ");
 		if (isEvenRecursive(text)) {
-			io.writeln(String.format("La cadena tiene %d caracteres: es par", text.length()));
+			io.writeln(String.format("La cadena tiene %d caracteres es par", text.length()));
 		} else {
-			io.writeln(String.format("La cadena tiene %d caracteres: es impar", text.length()));
+			io.writeln(String.format("La cadena tiene %d caracteres es impar", text.length()));
 		}
 	}
 

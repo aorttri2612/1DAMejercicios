@@ -78,7 +78,8 @@ public class Room {
 
 	@Override
 	public String toString() {
-		String personas = (capacity == 1) ? "persona" : "personas";
+		String personas;
+		personas = (capacity == 1) ? "persona" : "personas";
 		return String.format("Habitación: %d con capacidad de %d %s y con precio por noche de %.2f",
 				number, capacity, personas, nightlyRate);
 	}

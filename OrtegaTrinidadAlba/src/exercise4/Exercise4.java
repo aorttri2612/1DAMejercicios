@@ -15,13 +15,12 @@ public class Exercise4 {
 
 	private ConsoleIO io = new ConsoleIO(new Scanner(System.in));
 
-	// Crea una matriz cuadrada de tamaño size con números aleatorios (0 a 99)
 	public int[][] createMatrix(int size) {
 		Random rnd = new Random();
 		int[][] matrix = new int[size][size];
 		for (int i = 0; i < size; i++) {
 			for (int j = 0; j < size; j++) {
-				matrix[i][j] = rnd.nextInt(100);
+				matrix[i][j] = rnd.nextInt(10);
 			}
 		}
 		return matrix;

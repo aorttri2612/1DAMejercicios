@@ -1,6 +1,6 @@
 import java.util.Random;
 
-import USERrEQUESTS.Colors;
+import userRequests.Colors;
 
 
 public class CuboRubik {
