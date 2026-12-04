@@ -86,7 +86,7 @@ public class Exercise5 {
 			io.writeln(habitacion.creationOrderMessage());
 
 			habitacion.reduceCapacity((byte) -3);
-		} catch (IllegalArgumentException e) {
+		} catch (Exception e) {
 			io.writelnError("Error: " + e.getMessage());
 		}
 		try {

@@ -67,9 +67,7 @@ public class Room {
 		if (seats < 0) {
 			throw new IllegalArgumentException("No se puede reducir una cantidad de plazas negativa");
 		}
-		if (seats > capacity) {
-			throw new IllegalArgumentException("No se pueden reducir más plazas de las que hay");
-		}
+		
 		capacity -= seats;
 	}
 
