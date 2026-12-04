@@ -21,8 +21,7 @@ public class Exercise3 {
 		}
 		return charArray;
 	}
-
-	// Solo se usan length y charAt de la cadena
+	
 	public char[] createSubArray(char[] charArray, String searchString) {
 		int n = searchString.length();
 		for (int i = 0; i + n <= charArray.length; i++) {
